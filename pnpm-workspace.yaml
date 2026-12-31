@@ -1,3 +1,5 @@
+allowBuilds:
+  workerd: true
 minimumReleaseAgeExclude:
   - '@astrojs/internal-helpers@0.14.2'
   - '@astrojs/runtime@0.1.8'

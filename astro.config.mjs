@@ -1,8 +1,8 @@
 // @ts-check
 
 import mdx from '@astrojs/mdx';
-import node from '@astrojs/node';
 import sitemap from '@astrojs/sitemap';
+import cloudflare from '@astrojs/cloudflare';
 import { defineConfig, fontProviders } from 'astro/config';
 
 // https://astro.build/config
@@ -33,9 +33,7 @@ export default defineConfig({
               ],
           },
       },
-	],
+    ],
 
-    adapter: node({
-        mode: 'standalone',
-    }),
+  adapter: cloudflare(),
 });
